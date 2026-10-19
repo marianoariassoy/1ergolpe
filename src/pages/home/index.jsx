@@ -25,7 +25,7 @@ const Welcome = () => {
             <Link
               to={`/torneos-temporada/${item.id}`}
               key={item.id}
-              className='italic border-b border-primary pb-6'
+              className='italic font-black border-b border-primary pb-6'
             >
               {item.name}
             </Link>
@@ -47,10 +47,11 @@ const Welcome = () => {
             />
           </div>
         </div>
+        <div className='absolute top-0 left-0 w-screen h-screen bg-black/30 -z-10  '></div>
         <img
-          src='/assets/images/bg.jpg'
+          src='/assets/images/bg-junio.jpeg'
           alt='background'
-          className='absolute top-0 left-0 w-full h-full object-cover object-center -z-10'
+          className='absolute top-0 left-0 w-full h-full object-cover object-center -z-20'
         />
       </div>
 

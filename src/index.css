@@ -11,6 +11,7 @@
 .nav-link:hover {
   text-decoration: underline;
   text-decoration-thickness: 3px;
+  color: #a9c8ff;
 }
 svg {
   fill: currentColor;
@@ -23,6 +24,10 @@ input::placeholder {
   background-image: url('/assets/images/magnifying-glass-solid.svg');
   background-repeat: no-repeat;
   background-position: 95%;
+}
+.italic {
+  font-style: italic;
+  font-weight: 700;
 }
 .fade-in {
   animation: fadeIn 0.3s ease forwards;

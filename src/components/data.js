@@ -10,6 +10,10 @@ export const menu = [
 
 export const rankingOptions = [
   {
+    name: 'Damas Super A',
+    category: 28
+  },
+  {
     name: 'Damas A',
     category: 16
   },

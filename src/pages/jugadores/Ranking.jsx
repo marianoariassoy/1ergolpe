@@ -7,7 +7,7 @@ import TitleRow from '../../components/TitleRow'
 
 const JugadoresRanking = () => {
   const { data, loading } = useFetch(`/ranking`)
-  const [filter, setFilter] = useState(16)
+  const [filter, setFilter] = useState(28)
   const [year, setYear] = useState(2026)
   const [dataFiltered, setDataFiltered] = useState([])
 

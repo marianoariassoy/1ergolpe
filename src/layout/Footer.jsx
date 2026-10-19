@@ -14,10 +14,10 @@ const Footer = () => {
   if (loading) return <Loader />
 
   return (
-    <section className='w-screen flex flex-col text-center text-sm'>
+    <section className='w-screen flex flex-col text-center'>
       {location.pathname === '/' && (
         <div className='w-full px-6 mt-6'>
-          <div className='w-full max-w-3xl mx-auto mb-6 bg-white rounded-lg shadow-2xl p-2'>
+          <div className='w-full max-w-3xl mx-auto mb-6 bg-white rounded-xl shadow-2xl p-2'>
             <Swiper
               modules={[Autoplay]}
               spaceBetween={20}
@@ -51,7 +51,7 @@ const Footer = () => {
         </div>
       )}
 
-      <div className='flex flex-col bg-black/50 px-6 py-6 text-white/70'>
+      <div className='flex flex-col  px-6 py-6 text-white/70'>
         <div className='font-bold'>PrimerGolpe Tenis &copy; {year}</div>
         <div className='flex gap-x-2 items-center justify-center flex-wrap'>
           <div>CACyP Don Torcuato, Buenos Aires.</div>

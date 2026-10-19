@@ -3,7 +3,7 @@ module.exports = {
   content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
   theme: {
     fontFamily: {
-      sans: 'Montserrat, sans-serif'
+      sans: 'Geist, sans-serif'
     }
   },
   plugins: [require('daisyui')],
@@ -12,9 +12,9 @@ module.exports = {
       {
         dark: {
           'base-content': '#EEE',
-          primary: '#61ff4c',
-          accent: '#61ff4c',
-          'base-100': '#323232',
+          primary: '#a9c8ff',
+          accent: '#a9c8ff',
+          'base-100': '#2e2f44',
           'base-300': '#252525'
         }
       }
