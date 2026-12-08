@@ -14,10 +14,10 @@ const Footer = () => {
   if (loading) return <Loader />
 
   return (
-    <section className='w-screen flex flex-col text-center'>
+    <section className='w-screen flex flex-col text-center pt-8'>
       {location.pathname === '/' && (
         <div className='w-full px-6 mt-6'>
-          <div className='w-full max-w-3xl mx-auto mb-6 bg-white rounded-xl shadow-2xl p-2'>
+          <div className='w-full max-w-3xl mx-auto mb-6 bg-white rounded-lg shadow-2xl p-2'>
             <Swiper
               modules={[Autoplay]}
               spaceBetween={20}
@@ -51,8 +51,25 @@ const Footer = () => {
         </div>
       )}
 
-      <div className='flex flex-col  px-6 py-6 text-white/70'>
-        <div className='font-bold'>PrimerGolpe Tenis &copy; {year}</div>
+      <div className='flex items-center justify-center gap-x-4'>
+        <div className='h-16 aspect-square rounded-full overflow-auto'>
+          <img
+            src='/assets/logos/1ergolpe.jpg'
+            className='object-cover object-center w-full'
+            alt='Logo Caza y Pesca'
+          />
+        </div>
+        <div className='h-16 aspect-square rounded-full overflow-auto'>
+          <img
+            src='/assets/logos/cyp.jpg'
+            className='object-cover object-center w-full'
+            alt='Logo Caza y Pesca'
+          />
+        </div>
+      </div>
+
+      <div className='flex flex-col px-6 py-4 text-white/70'>
+        <div className='font-semibold'>PrimerGolpe Tenis &copy; {year}</div>
         <div className='flex gap-x-2 items-center justify-center flex-wrap'>
           <div>CACyP Don Torcuato, Buenos Aires.</div>
           <div className='flex items-center justify-center gap-x-1'>

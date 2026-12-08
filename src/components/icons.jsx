@@ -4,8 +4,8 @@ export const Logo = () => {
       version='1.1'
       x='0px'
       y='0px'
-      width='180px'
-      height='40px'
+      width='195px'
+      height='55px'
       viewBox='0 0 200 60'
     >
       <path

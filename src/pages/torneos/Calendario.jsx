@@ -10,7 +10,7 @@ const Calendario = ({ id_season }) => {
 
   return (
     <div className='flex flex-col gap-y-6'>
-      <h1 className='font-bold mx-6 text-center text-primary text-lg'>Calendario 📅</h1>
+      <h1 className='font-bold mx-6 text-center text-primary text-lg'>Calendario</h1>
 
       <section className='fade-in mb-3'>
         <div className='overflow-x-auto text-sm mb-6'>

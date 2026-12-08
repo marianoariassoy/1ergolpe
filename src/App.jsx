@@ -1,6 +1,7 @@
 import { BrowserRouter, Route, Routes } from 'react-router-dom'
 import Layout from './layout/Layout'
-import Welcome from './pages/home'
+import Welcome from './pages/index'
+import Home from './pages/home'
 import Tournaments from './pages/torneos'
 import JugadoresProfile from './pages/jugadores/Perfil'
 import Ranking from './pages/jugadores/Ranking'
@@ -27,6 +28,10 @@ const App = () => {
           <Route
             path='/'
             element={<Welcome />}
+          />
+          <Route
+            path='/home/:sport'
+            element={<Home />}
           />
           <Route
             path='/torneos/:id'

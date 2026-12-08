@@ -10,9 +10,7 @@ const TornamentsChampion = ({ id, name, image }) => {
 
   return (
     <div className='flex flex-col gap-y-3 items-center mb-3'>
-      <h2 className='italic text-primary lg:text-lg text-center'>
-        Campéon <span className='not-italic'>🏆</span>{' '}
-      </h2>
+      <h2 className='italic text-primary lg:text-lg text-center'>Campéon</h2>
       <div className='flex flex-col items-center gap-y-2'>
         {image ? (
           <div className='avatar'>

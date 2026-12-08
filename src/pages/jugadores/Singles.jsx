@@ -21,6 +21,9 @@ const JugadoresSingles = ({ id }) => {
       name: 'G/P'
     },
     {
+      name: 'Deporte'
+    },
+    {
       name: 'Torneo'
     }
   ]
@@ -65,6 +68,7 @@ const JugadoresSingles = ({ id }) => {
                     </div>
                   )}
                 </td>
+                <td>{item.tournament_sport}</td>
                 <td>
                   <Link
                     to={`/torneos/${item.tournament_id}`}

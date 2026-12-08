@@ -10,9 +10,7 @@ const TornamentsChampion = ({ data }) => {
 
   return (
     <div className='flex flex-col gap-y-3 items-center mb-3'>
-      <h2 className='italic text-primary lg:text-lg text-center'>
-        Campéones <span className='not-italic'>🏆</span>{' '}
-      </h2>
+      <h2 className='font-bold text-primary lg:text-lg text-center'>Campéones</h2>
       <div className='flex gap-2'>
         <div className='flex flex-col items-center gap-y-2 max-w-[6rem]'>
           {data.champion_image ? (

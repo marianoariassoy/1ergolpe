@@ -7,7 +7,7 @@ const Fixture = ({ data, type }) => {
 
   return (
     <section className='fade-in mb-3'>
-      {+type !== 1 && <h1 className='italic text-primary text-center lg:text-lg mt-6 mb-3'>Fixture</h1>}
+      {+type !== 1 && <h1 className='font-bold text-primary text-center text-lg mt-6 mb-3'>Fixture</h1>}
 
       <div className='overflow-x-auto text-sm'>
         <table className='table w-full'>

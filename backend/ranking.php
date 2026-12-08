@@ -79,7 +79,6 @@ if (isset($_GET['add'])) {
     $page = isset($_POST['page']) ? (int)$_POST['page'] : 1;
   }
 
-
   if (isset($_POST['year'])) {
     $year = (int)$_POST['year'];
     $page = 1;
@@ -207,7 +206,6 @@ require("includes/head.php");
           <div class="col-6">
             <h2> <strong><?php echo $title_sec ?></strong> (<?php echo $total ?>)</h2>
           </div>
-
         </div>
         <?php
         require_once("./includes/order-ranking.php");

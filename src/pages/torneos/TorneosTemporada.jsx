@@ -17,7 +17,7 @@ const Torneos = () => {
       </div>
 
       <div className='flex flex-col gap-y-4'>
-        <h1 className='font-bold mx-6 text-center text-primary text-lg'>Categorías 🏆</h1>
+        <h1 className='font-bold mx-6 text-center text-primary text-lg'>Categorías</h1>
         <div className='flex flex-col gap-y-1 items-center font-medium text-center'>
           {dataFiltered &&
             dataFiltered.map(item => (
