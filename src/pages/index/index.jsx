@@ -1,6 +1,8 @@
 import { Helmet } from 'react-helmet'
 import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
+import { Fade } from 'react-slideshow-image'
+import 'react-slideshow-image/dist/styles.css'
 
 const Welcome = () => {
   useEffect(() => {
@@ -11,30 +13,63 @@ const Welcome = () => {
     }
   }, [])
 
+  const properties = {
+    arrows: false,
+    transitionDuration: 1000,
+    duration: 3000,
+    pauseOnHover: false,
+    autoplay: true,
+    indicators: false
+  }
+
   return (
     <section className='fade-in m-auto max-w-lg flex justify-center items-center text-center h-full'>
       <div className='flex flex-col'>
-        <div className='text-4xl lg:text-5xl flex flex-col gap-y-4 cursor-pointer transition-colors mx-6'>
+        <div className='text-xl lg:text-2xl flex flex-col gap-y-4 cursor-pointer transition-colors mx-6'>
           <Link
             to={`/home/tenis`}
-            className='italic font-black  pb-6'
+            className='flex items-center justify-center gap-x-2 font-bold bg-orange-400/90 rounded-2xl px-4 py-3 text-white w-80'
           >
-            TENIS
+            <div className='h-10 aspect-square rounded-full overflow-auto'>
+              <img
+                src='/assets/logos/1ergolpe.jpg'
+                className='object-cover object-center w-full'
+                alt='Logo Caza y Pesca'
+              />
+            </div>
+            Tenis
           </Link>
           <Link
             to={`/home/padel`}
-            className='italic font-black'
+            className='flex items-center justify-center gap-x-2 font-bold bg-blue-500/90 rounded-2xl px-4 py-3 text-white w-80'
           >
-            PÁDEL
+            <div className='h-10 aspect-square rounded-full overflow-auto'>
+              <img
+                src='/assets/logos/1ergolpe.jpg'
+                className='object-cover object-center w-full'
+                alt='Logo Caza y Pesca'
+              />
+            </div>
+            Pádel
           </Link>
         </div>
 
         <div className='absolute top-0 left-0 w-screen h-screen bg-black/30 -z-10  '></div>
-        <img
-          src='/assets/images/bg-junio.jpeg'
-          alt='background'
-          className='absolute opacity-75 top-0 left-0 w-full h-full object-cover object-center -z-20 saturate-80'
-        />
+
+        <div className='absolute top-0 left-0 h-screen w-screen opacity-70 -z-10'>
+          <Fade {...properties}>
+            <img
+              src='/assets/images/tenis.jpg'
+              alt='background'
+              className='object-center -z-20 saturate-80 h-screen w-screen  object-cover fade-in'
+            />
+            <img
+              src='/assets/images/padel.jpg'
+              alt='background'
+              className='object-center -z-20 saturate-80 h-screen w-screen  object-cover fade-in'
+            />
+          </Fade>
+        </div>
       </div>
 
       <Helmet>

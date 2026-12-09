@@ -17,7 +17,7 @@ const Footer = () => {
     <section className='w-screen flex flex-col text-center pt-8'>
       {location.pathname === '/' && (
         <div className='w-full px-6 mt-6'>
-          <div className='w-full max-w-3xl mx-auto mb-6 bg-white rounded-lg shadow-2xl p-2'>
+          <div className='w-full max-w-3xl mx-auto mb-6 bg-white rounded-2xl shadow-2xl p-2'>
             <Swiper
               modules={[Autoplay]}
               spaceBetween={20}

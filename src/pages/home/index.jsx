@@ -39,12 +39,11 @@ const Welcome = () => {
               </Link>
             ))}
         </div>
-
         <div className='absolute top-0 left-0 w-screen h-screen bg-black/30 -z-10  '></div>
         <img
-          src='/assets/images/bg-junio.jpeg'
+          src={sportNumber === 1 ? '/assets/images/tenis.jpg' : '/assets/images/padel.jpg'}
           alt='background'
-          className='absolute opacity-75 top-0 left-0 w-full h-full object-cover object-center -z-20 saturate-80'
+          className='absolute opacity-60 top-0 left-0 w-full h-full object-cover object-center -z-20'
         />
       </div>
 
